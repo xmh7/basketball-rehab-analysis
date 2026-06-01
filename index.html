@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小红书篮球运动损伤康复内容传播分析</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:"Microsoft YaHei",sans-serif;
+background:#f4f7fb;
+color:#333;
+line-height:1.8;
+}
+
+header{
+height:100vh;
+background:linear-gradient(135deg,#0f4c81,#2b7de9);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero{
+max-width:1000px;
+}
+
+.hero h1{
+font-size:52px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:15px;
+}
+
+.hero-btn{
+display:inline-block;
+padding:15px 30px;
+background:white;
+color:#0f4c81;
+font-weight:bold;
+text-decoration:none;
+border-radius:8px;
+margin-top:20px;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+section{
+background:white;
+margin:30px 0;
+padding:40px;
+border-radius:15px;
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+h2{
+color:#0f4c81;
+margin-bottom:25px;
+padding-left:15px;
+border-left:6px solid #2b7de9;
+}
+
+.card-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:#eef5ff;
+padding:25px;
+border-radius:12px;
+text-align:center;
+}
+
+.flow{
+text-align:center;
+font-size:22px;
+font-weight:bold;
+color:#2b7de9;
+line-height:2;
+}
+
+.chart{
+margin-bottom:50px;
+}
+
+.chart img{
+width:100%;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.chart h3{
+margin:20px 0;
+color:#0f4c81;
+}
+
+.insight{
+background:#eef5ff;
+padding:25px;
+border-radius:12px;
+margin-bottom:20px;
+}
+
+.btn{
+display:inline-block;
+background:#2b7de9;
+color:white;
+padding:15px 30px;
+border-radius:8px;
+text-decoration:none;
+font-size:18px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table th,
+table td{
+border:1px solid #ddd;
+padding:15px;
+text-align:center;
+}
+
+table th{
+background:#2b7de9;
+color:white;
+}
+
+footer{
+background:#1a1a1a;
+color:white;
+text-align:center;
+padding:40px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>🏀 小红书篮球运动损伤康复内容传播分析</h1>
+
+<p>基于小红书平台篮球损伤康复内容的数据挖掘与传播规律研究</p >
+
+<p>
+项目成员：
+徐铭皓｜张天骋｜张竞航｜蔡宇轩｜穆天赐
+</p >
+
+<a class="hero-btn" href=" ">
+查看分析结果
+</a >
+
+</div>
+
+</header>
+
+<div class="container">
+
+<section>
+
+<h2>项目背景</h2>
+
+<p>
+随着篮球运动参与人数持续增长，运动损伤及康复问题受到广泛关注。
+本研究基于小红书平台篮球损伤康复相关笔记数据，
+从内容分类、用户互动、发布时间及传播效果等维度展开分析，
+探索篮球损伤康复内容的传播规律与用户需求特征。
+</p >
+
+</section>
+
+<section>
+
+<h2>数据概览</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>数据样本</h3>
+<p>310篇</p >
+</div>
+
+<div class="card">
+<h3>内容分类</h3>
+<p>7类</p >
+</div>
+
+<div class="card">
+<h3>统计指标</h3>
+<p>点赞 / 收藏 / 评论</p >
+</div>
+
+<div class="card">
+<h3>时间跨度</h3>
+<p>2021-2026</p >
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>研究流程</h2>
+
+<div class="flow">
+
+数据采集<br>
+↓<br>
+数据清洗<br>
+↓<br>
+Excel统计分析<br>
+↓<br>
+FineBI可视化分析<br>
+↓<br>
+传播规律研究<br>
+↓<br>
+研究结论
+
+</div>
+
+</section>
+
+<section id="analysis">
+
+<h2>数据可视化分析成果</h2>
+
+<div class="chart">
+<h3>图1 内容分类互动表现</h3>
+<img src="images/chart1.jpg">
+<p>
+康复训练/动作教学类内容在点赞、收藏和评论三个维度均处于领先地位，
+说明用户更加关注具有实用价值和指导意义的康复训练内容。
+</p >
+</div>
+
+<div class="chart">
+<h3>图2 内容分类结构分布</h3>
+<img src="images/chart2.jpg">
+<p>
+康复训练教学与急救处理类内容占据主要比例，
+表明平台用户对运动损伤处理和康复训练具有较强需求。
+</p >
+</div>
+
+<div class="chart">
+<h3>图3 发布时间变化趋势</h3>
+<img src="images/chart3.jpg">
+<p>
+篮球运动损伤康复内容整体呈现增长趋势，
+特别是近两年热度提升明显。
+</p >
+</div>
+
+<div class="chart">
+<h3>图4 点赞收藏比分析</h3>
+<img src="images/chart4.jpg">
+<p>
+训练教学类内容具有更高收藏率，
+反映用户更愿意保存并长期参考相关内容。
+</p >
+</div>
+
+<div class="chart">
+<h3>图5 整体热度趋势分析</h3>
+<img src="images/chart5.jpg">
+<p>
+篮球损伤康复赛道持续升温，
+平台关注度不断提高。
+</p >
+</div>
+
+<div class="chart">
+<h3>图6 平均互动数据分析</h3>
+<img src="images/chart6.jpg">
+<p>
+康复训练教学内容平均点赞和收藏表现最佳，
+是最具传播价值的内容类型。
+</p >
+</div>
+
+</section>
+
+<section>
+
+<h2>核心研究发现</h2>
+
+<div class="insight">
+<h3>洞察一</h3>
+用户最关注康复训练教学与动作指导类内容。
+</div>
+
+<div class="insight">
+<h3>洞察二</h3>
+视频化与实操性内容传播效果显著优于纯理论内容。
+</div>
+
+<div class="insight">
+<h3>洞察三</h3>
+专业背景和科学依据能够提高用户信任度与收藏率。
+</div>
+
+</section>
+
+<section>
+
+<h2>FineBI数据驾驶舱</h2>
+
+<p>
+点击按钮查看完整交互式可视化分析成果。
+</p >
+
+<br>
+
+<a class="btn"
+href="https://demo.fanruan.com/webroot/decision/v5/conf/subject/page/edit/2cab0a251f0c49fb9bbc04252cf68ac2/report/11f346c5d95e4b4887e578251368c8e3"
+target="_blank">
+进入 FineBI 仪表板
+</a >
+
+</section>
+
+<section>
+
+<h2>成员分工</h2>
+
+<table>
+
+<tr>
+<th>成员</th>
+<th>负责内容</th>
+</tr>
+
+<tr>
+<td>徐铭皓</td>
+<td>项目统筹、数据分析、研究报告撰写</td>
+</tr>
+
+<tr>
+<td>张天骋</td>
+<td>数据采集、数据整理与清洗</td>
+</tr>
+
+<tr>
+<td>张竞航</td>
+<td>FineBI可视化设计与仪表板制作</td>
+</tr>
+
+<tr>
+<td>蔡宇轩</td>
+<td>统计分析与图表制作</td>
+</tr>
+
+<tr>
+<td>穆天赐</td>
+<td>网页设计与成果展示</td>
+</tr>
+
+</table>
+
+</section>
+
+<section>
+
+<h2>研究结论</h2>
+
+<p>
+研究结果表明，篮球运动损伤康复内容已经形成稳定且持续增长的内容赛道。
+用户更关注具有实操性、专业性和可重复利用价值的康复训练内容。
+未来相关内容创作应重点围绕康复训练指导、损伤预防科普以及真实案例分享展开，
+从而提升传播效果和用户价值。
+</p >
+
+</section>
+
+</div>
+
+<footer>
+
+<h3>上海体育大学</h3>
+
+<p>
+《小红书篮球运动损伤康复内容传播分析》
+</p >
+
+<p>
+课程大作业展示网站
+</p >
+
+<p>
+2026
+</p >
+
+</footer>
+
+</body>
+</html>
